@@ -1,0 +1,4 @@
+cc filename.c
+.\a.exe
+gcc -I. main.c mathops.c -o main
+cd fileName // To go inside the inserted file
